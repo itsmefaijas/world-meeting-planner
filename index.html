@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>World Meeting Planner — find a time that works for everyone</title>
+<meta name="description" content="Pick the cities of everyone in the call and see a colour-coded time grid with working hours and each country's weekend (Friday–Saturday in Oman and Saudi Arabia, Saturday–Sunday in the UAE). Best slots highlighted, shareable link.">
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="top"><h1>World Meeting Planner</h1><p>Find a time that works across cities</p></header>
+<main>
+<section class="card">
+  <div class="row">
+    <label class="field">Add a city<select id="add"></select></label>
+    <label class="field">Date<input id="date" type="date"></label>
+    <label class="field">Working hours<select id="work"><option value="8-16">8:00–16:00</option><option value="9-17" selected>9:00–17:00</option><option value="9-18">9:00–18:00</option><option value="10-18">10:00–18:00</option></select></label>
+    <label class="field">Steps<select id="step"><option value="30">30 min</option><option value="60">1 hour</option></select></label>
+  </div>
+  <div class="chips" id="chips"></div>
+  <p class="legend note"><span style="background:#c9f0d3"></span>working <span style="background:#fff2c4"></span>early or late <span style="background:#e8ecf1"></span>off <span style="background:#f6d3d6"></span>weekend. Times are shown for the first city's day.</p>
+  <p id="best" aria-live="polite"></p>
+  <div class="wrap"><table class="g" id="grid"></table></div>
+  <p id="pick" aria-live="polite"></p>
+  <div class="row"><button class="primary" id="copy" type="button">Copy link</button><button type="button" id="copyText">Copy times as text</button></div>
+  <p id="msg" class="note"></p>
+</section>
+</main>
+<footer class="note">Built by Faijas Thacharakkal · <a href="https://github.com/itsmefaijas/world-meeting-planner">Source on GitHub</a> · MIT · Weekends shown are the usual office weekend in each country.</footer>
+<script src="planner.js"></script><script src="app.js"></script>
+</body></html>
