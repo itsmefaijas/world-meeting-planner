@@ -102,3 +102,10 @@ td.work{background:#c9f0d3}td.edge{background:#fff2c4}td.off{background:#e8ecf1;
 td.pick{outline:3px solid #0B1F33}col.best,td.best{box-shadow:inset 0 -4px 0 #1E9FE6}
 .chips{display:flex;flex-wrap:wrap;gap:.3rem}.chips span{background:#eef3f8;border-radius:1rem;padding:.15rem .3rem .15rem .7rem}.chips button{padding:0 .4rem;border:0;background:none}
 .legend span{display:inline-block;width:.9rem;height:.9rem;border-radius:.2rem;vertical-align:middle;margin:0 .2rem 0 .6rem}
+
+/* v3 features */
+.small{font-size:.8rem}
+.chips span button{margin-left:.15rem}
+.clocks{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0}.clocks div{border:1px solid var(--line);border-radius:var(--r-sm);padding:.35rem .7rem;font-size:.8rem;color:var(--muted);display:flex;flex-direction:column;min-width:7rem}.clocks b{font-size:1.25rem;color:var(--text)}
+.wk{width:100%;border-collapse:collapse;font-size:.88rem}.wk th{text-align:left;white-space:nowrap;padding:.4rem .6rem;width:5rem}.wk td{padding:.4rem .6rem}.wk tr{border-bottom:1px solid var(--line);cursor:pointer}.wk tr:hover{background:rgba(30,159,230,.08)}.wk tr.meh td{color:var(--muted)}
+.btn{text-decoration:none}

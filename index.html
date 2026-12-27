@@ -21,15 +21,20 @@
     <label class="field">Date<input id="date" type="date"></label>
     <label class="field">Working hours<select id="work"><option value="8-16">8:00–16:00</option><option value="9-17" selected>9:00–17:00</option><option value="9-18">9:00–18:00</option><option value="10-18">10:00–18:00</option></select></label>
     <label class="field">Steps<select id="step"><option value="30">30 min</option><option value="60">1 hour</option></select></label>
+    <label class="field">Meeting length<select id="len"><option value="30">30 min</option><option value="60">1 hour</option><option value="90">1.5 hours</option><option value="120">2 hours</option></select></label>
+    <label class="field"><span><input id="h12" type="checkbox"> 12-hour clock</span></label>
   </div>
+  <div class="row"><label class="field" style="flex:1">Meeting title<input id="title" maxlength="80" placeholder="Weekly sync"></label></div>
   <div class="chips" id="chips"></div>
-  <p class="legend note"><span style="background:#c9f0d3"></span>working <span style="background:#fff2c4"></span>early or late <span style="background:#e8ecf1"></span>off <span style="background:#f6d3d6"></span>weekend. Times are shown for the first city's day.</p>
+  <div class="clocks" id="clocks" aria-label="Time now in each city"></div>
+  <p class="note small">Tap ⏰ on a city to set that person's own hours (for example 8–14 in Ramadan), ✎ to add their name, ★ to make it the base city.</p><p class="legend note"><span style="background:#c9f0d3"></span>working <span style="background:#fff2c4"></span>early or late <span style="background:#e8ecf1"></span>off <span style="background:#f6d3d6"></span>weekend. Times are shown for the first city's day.</p>
   <p id="best" aria-live="polite"></p>
   <div class="wrap"><table class="g" id="grid"></table></div>
   <p id="pick" aria-live="polite"></p>
-  <div class="row"><button class="primary" id="copy" type="button">Copy link</button><button type="button" id="copyText">Copy times as text</button></div>
+  <div class="row"><button class="primary" id="copy" type="button">Copy link</button><button type="button" id="copyText">Copy times as text</button><button type="button" id="icsB">Add to calendar (.ics)</button><a class="btn" id="gcal" target="_blank" rel="noopener">Google Calendar</a><a class="btn" id="wa" target="_blank" rel="noopener">Send on WhatsApp</a></div>
   <p id="msg" class="note"></p>
 </section>
+<section class="card"><h2>Best time each day this week</h2><table class="wk" id="week"></table><p class="note">Tap a day to open it in the grid.</p></section>
 </main>
 <footer class="note">Built by Faijas Thacharakkal · <a href="https://github.com/itsmefaijas/world-meeting-planner">Source on GitHub</a> · MIT · Weekends shown are the usual office weekend in each country. · <a href="https://github.com/itsmefaijas">More projects</a></footer>
 <script src="planner.js"></script><script src="app.js"></script>

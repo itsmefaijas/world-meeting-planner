@@ -6,11 +6,16 @@ Find a meeting time that works for everyone. Add the cities of the people in the
 
 ## Features
 
-- 24 cities, including every GCC capital, Sohar, Kochi and Kozhikode, plus South Asia, Europe, the US, Australia and Japan
+- 60 cities, including every GCC capital, Sohar, Salalah, Jeddah, Kochi, Kozhikode and Thiruvananthapuram, plus South and East Asia, Africa, Europe, the Americas and Australia
 - Correct weekends: Friday–Saturday in Oman, Saudi Arabia, Qatar, Kuwait and Bahrain; Saturday–Sunday in the UAE and most other countries
 - Choose working hours and 30-minute or hourly steps; daylight-saving days have the right number of slots
 - Best time is picked automatically; tap any column to choose your own
-- Copy a link, or copy the chosen time for every city as text for WhatsApp or email
+- Meeting length (30 minutes to 2 hours): only windows that work for the whole meeting are suggested
+- Each person can have their own hours (for example 8–14 in Ramadan) and a name, and any city can be the base
+- Best time for each day of the coming week, with live clocks for every city
+- 12-hour or 24-hour clock
+- Add the picked time to a calendar (.ics or Google Calendar) or send it on WhatsApp
+- Copy a link (it keeps cities, names, hours, length and title), or copy the chosen time for every city as text
 
 ## Run locally
 
